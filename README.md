@@ -49,7 +49,7 @@ Sua equipe foi contratada para implantar o banco de dados de uma rede de lojas. 
 - um script de importação feito por um estagiário, em `scripts/importar.py`;
 - o enunciado completo, em `docs/Atividade_Integracao_de_Dados.pdf`.
 
-⚠️ **O material contém erros intencionais**, no DDL, nos dados e no script. Encontrar, explicar e corrigir esses erros faz parte da avaliação. Não confie em nada sem testar.
+**O material contém erros intencionais**, no DDL, nos dados e no script. Encontrar, explicar e corrigir esses erros faz parte da avaliação. Não confie em nada sem testar.
 
 Uma entrada de mercadoria se liga ao seu pedido de compra pelo campo `ordem_compra`.
 
@@ -118,4 +118,4 @@ sql/04_validacao.sql                Parte 4
 6. Para entregar, um integrante abre o fork e clica em **Contribute → Open pull request**, preenche o modelo e clica em **Create pull request**. Cada novo `git push` atualiza o mesmo Pull Request até o prazo.
 7. A apresentação é em **26/11/2026**, e vale o que estiver no Pull Request nessa data.
 
-⚠️ Não editem o repositório do professor, só o fork da equipe. Um Pull Request por equipe.
+
